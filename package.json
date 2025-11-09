@@ -1,0 +1,10 @@
+{
+  "name": "vat-compliance-api",
+  "version": "1.0.0",
+  "description": "API for validating EU VAT numbers via VIES.",
+  "main": "api/vat-verify.js",
+  "dependencies": {
+    "soap": "^1.0.0" 
+  },
+  "license": "ISC"
+}
